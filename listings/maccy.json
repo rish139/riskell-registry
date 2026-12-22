@@ -1,0 +1,23 @@
+{
+  "atoms": [
+    "maccy"
+  ],
+  "id": "maccy",
+  "kind": "atom",
+  "kit": "^0.6",
+  "license": "MIT",
+  "name": "Maccy",
+  "preview": "preview.png",
+  "repo": "https://github.com/r3dlobst3r/riskell-maccy",
+  "rev": "7fc355096ca72c194e9caf3451833a1ddea970a3",
+  "summary": "Maccy clipboard history as a native hover card: click a clip to copy it back.",
+  "version": "0.1.0",
+  "authors": [
+    "r3dlobst3r"
+  ],
+  "$schema": "../schema/listing.schema.json",
+  "keywords": [
+    "clipboard",
+    "maccy"
+  ]
+}
