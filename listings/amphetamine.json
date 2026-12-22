@@ -1,0 +1,19 @@
+{
+  "id": "amphetamine",
+  "kind": "pill",
+  "license": "MIT",
+  "name": "Amphetamine",
+  "preview": "preview.png",
+  "repo": "https://github.com/r3dlobst3r/riskell-amphetamine",
+  "rev": "7700dceb6b1997ddcf68a635458854e9605662bb",
+  "summary": "Amphetamine keep-awake status on the bar; click to start or end a session.",
+  "version": "0.1.0",
+  "authors": [
+    "r3dlobst3r"
+  ],
+  "$schema": "../schema/listing.schema.json",
+  "keywords": [
+    "keep-awake",
+    "amphetamine"
+  ]
+}
